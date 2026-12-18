@@ -1,0 +1,47 @@
+# Local Python and Node environments
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+node_modules/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Per-user configs and local credentials
+.env
+.env.*
+*.pem
+*.key
+auth.json
+cookies*.json
+storage_state*.json
+.local/
+.dsh/
+.trial-browser/
+trial-browser/
+browser-profile/
+DevToolsActivePort
+User Data/
+Local State
+Default/
+Profile */
+
+# Demo runs, task outputs, exports and automatically generated diagnostics
+demo-output/
+scrape-data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.xlsx
+*.xls
+*.csv
+*.jsonl
+*.log
+*.zip
+*.har
+quality.json
+status.json
+status.tmp

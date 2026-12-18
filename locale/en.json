@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Comment Data Collection Workflow",
+    "description": "Local workflow with a synthetic demo, comment collection, quality checks, spreadsheet export and feedback.",
+    "detail": "README.md"
+  }
+}

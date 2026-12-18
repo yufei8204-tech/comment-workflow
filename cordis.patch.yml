@@ -1,0 +1,4 @@
+- insert:
+    - id: comment-data-collection-workflow
+      name: dsh-comment-data-collection-workflow
+      config: {}

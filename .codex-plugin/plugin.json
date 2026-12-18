@@ -1,0 +1,17 @@
+{
+  "name": "comment-data-collection-workflow",
+  "version": "0.3.6-rc.2",
+  "description": "评论数据采集工作流 · 公开测试版。包含离线合成演示、授权范围内的公开评论采集、数据核验、Excel 和对话反馈。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "评论数据采集工作流",
+    "shortDescription": "评论采集、质检与 Excel 导出试用",
+    "longDescription": "评论数据采集工作流 · 公开测试版。包含离线合成演示、授权范围内的公开评论采集、数据核验、Excel 和对话反馈。",
+    "developerName": "yufei8204-tech",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "请运行评论采集工作流的离线合成演示，不启动浏览器。",
+      "生成试用反馈"
+    ]
+  }
+}

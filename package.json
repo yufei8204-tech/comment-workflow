@@ -1,0 +1,27 @@
+{
+  "name": "dsh-comment-data-collection-workflow",
+  "version": "0.3.6-rc.2",
+  "private": true,
+  "type": "module",
+  "description": "评论数据采集工作流 · 公开测试版。包含离线合成演示、授权范围内的公开评论采集、数据核验、Excel 和对话反馈。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "skills",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
